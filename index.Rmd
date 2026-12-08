@@ -130,68 +130,103 @@ print_laboratory_skills(laboratory_skills)
 
 Updated: `r Sys.Date()`.
 
+
 # Main
 
 ## Zachary Drum {#title}
 
-## Education {data-icon="graduation-cap" .education }
+## Education {data-icon="graduation-cap" .education}
 
 ```{r}
 print_section(position_data, 'education')
 ```
 
-## RESEARCH EXPERIENCE {data-icon="briefcase" .research}
+## Teaching Appointments {data-icon="chalkboard-teacher" .teaching}
+
+```{r}
+print_section(position_data, 'teaching_positions')
+```
+
+## Research Appointments {data-icon="briefcase" .research}
 
 ```{r}
 print_section(position_data, 'research_positions')
 ```
 
-## TEACHING EXPERIENCE {data-icon="chalkboard-teacher" .teaching}
+## Curriculum and Course Development {data-icon="book" .teaching}
 
 ```{r}
-print_section(position_data, 'research_positions')
+print_section(position_data, 'course_development')
 ```
 
-## INDUSTRY EXPERIENCE {data-icon="briefcase" .research}
+## Research Mentorship {data-icon="users" .teaching}
 
 ```{r}
-print_section(position_data, 'industry_positions')
+print_section(position_data, 'research_mentorship')
 ```
 
-## PUBLICATION IN PRESS {data-icon="file-text-o" .publication}
+## Peer-Reviewed Publications {data-icon="file-text-o" .publication}
 
 ```{r}
 print_section(position_data, 'in_press_academic_articles')
 ```
 
-## PUBLICATION IN REVIEW {data-icon="file-text-o" .publication}
+## Manuscripts Under Review and Preprints {data-icon="file-text-o" .publication}
 
 ```{r}
 print_section(position_data, 'in_review_academic_articles')
 ```
 
-## PUBLICATION IN PREP {data-icon="file-text-o" .publication}
+## Manuscripts in Preparation {data-icon="file-text-o" .publication}
 
 ```{r}
 print_section(position_data, 'in_prep_academic_articles')
 ```
 
-## Scholarship, Traineeships, and Awards {data-icon="trophy" .awards}
+## Fellowships and Research Funding {data-icon="trophy" .awards}
+
+```{r}
+print_section(position_data, 'fellowships_and_funding')
+```
+
+## Honors and Awards {data-icon="trophy" .awards}
 
 ```{r}
 print_section(position_data, 'awards')
 ```
 
-## Oral presentation {data-icon=microphone-alt .oral}
+## Oral Presentations {data-icon="microphone-alt" .oral}
 
 ```{r}
 print_section(position_data, 'oral_presentations')
 ```
 
-## Poster presentation {data-icon="newspaper-o" .poster}
+## Poster Presentations {data-icon="newspaper-o" .poster}
 
 ```{r}
 print_section_month(position_data, 'poster_presentations')
 ```
 
+## Institutional and Professional Service {data-icon="users" .teaching}
 
+```{r}
+print_section(position_data, 'service')
+```
+
+## Pedagogical Training and Professional Development {data-icon="graduation-cap" .teaching}
+
+```{r}
+print_section(position_data, 'pedagogical_training')
+```
+
+## Research and Technical Expertise {data-icon="flask" .research}
+
+```{r}
+print_section(position_data, 'technical_expertise')
+```
+
+## Industry and Clinical Experience {data-icon="briefcase" .research}
+
+```{r}
+print_section(position_data, 'industry_positions')
+```
